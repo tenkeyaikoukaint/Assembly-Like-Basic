@@ -57,8 +57,8 @@ def parse(vm):
         for i in range(length):
             vm.memory[vm.counter] = ord(string[i])
             count(vm, 1)
-    elif op == "store" or op == "store+":
-        vm.memory[vm.counter] = int(arg)
+    elif op == "store" or op == "store*+":
+        vm.memory[vm.counter] = int(vm.acc)
     elif op == "stores" or op == "stores*+":
         length = min(vm.acc, len(arg))
         for i in range(length):
